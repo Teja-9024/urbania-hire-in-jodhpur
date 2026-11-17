@@ -17,7 +17,7 @@ const rajasthanCities: City[] = [
       "Force Urbania hire in Jaipur for airport transfers, city sightseeing, weddings and outstation trips across Rajasthan.",
     intro: [
       "Jaipur is Rajasthan's largest hub for group travel — most wedding parties, corporate offsites and multi-city tour circuits start or end here. As the state capital with the busiest airport in Rajasthan, Jaipur sees the highest demand for group vehicles that can handle both city sightseeing and long outstation legs.",
-      "Urbania Hire Rajasthan keeps a dedicated fleet based in Jaipur, with drivers who know the city's palace routes, the airport terminals, and the highway corridors toward Jodhpur, Udaipur, Jaisalmer and Delhi.",
+      "Urbania Hire Jodhpur keeps a dedicated fleet available for Jaipur, with drivers who know the city's palace routes, the airport terminals, and the highway corridors toward Jodhpur, Udaipur, Jaisalmer and Delhi.",
     ],
     localPickupInfo:
       "We offer pickup from Jaipur International Airport, Jaipur Junction railway station, and any hotel or residential address across the city, including Malviya Nagar, C-Scheme, Vaishali Nagar and Mansarovar.",
@@ -55,7 +55,7 @@ const rajasthanCities: City[] = [
       {
         question: "Do you provide Urbania for Jaipur to Jodhpur or Udaipur outstation trips?",
         answer:
-          "Yes, Jaipur is our primary hub for outstation departures toward Jodhpur, Udaipur, Jaisalmer, Bikaner and Delhi. See our route pages for distance and duration details.",
+          "Yes, Jaipur is one of our busiest outstation routes, with departures toward Jodhpur, Udaipur, Jaisalmer, Bikaner and Delhi. See our route pages for distance and duration details.",
       },
     ],
     seo: {

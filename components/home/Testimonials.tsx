@@ -1,4 +1,5 @@
 import { testimonials } from "@/data/testimonials";
+import { SectionHeading } from "@/components/shared/SectionHeading";
 import { siteConfig } from "@/data/site";
 import { TestimonialsCarousel } from "./TestimonialsCarousel";
 
@@ -6,11 +7,13 @@ export function Testimonials() {
   return (
     <section className="section bg-muted/40">
       <div className="container">
-        <div className="flex flex-col items-center gap-2 text-center">
-          <h2 className="text-2xl md:text-3xl">What Our Customers Say</h2>
-          <p className="max-w-2xl text-muted-foreground">Real reviews from our customers on Google.</p>
-        </div>
-        <div className="mt-7">
+        <SectionHeading
+          eyebrow="Customer Reviews"
+          title="What Our"
+          highlight="Customers Say"
+          description="Real reviews from our customers on Google."
+        />
+        <div className="mt-10">
           <TestimonialsCarousel items={testimonials} reviewUrl={siteConfig.googleReviewUrl} />
         </div>
       </div>

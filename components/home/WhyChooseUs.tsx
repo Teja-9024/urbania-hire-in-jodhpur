@@ -1,3 +1,4 @@
+import { SectionHeading } from "@/components/shared/SectionHeading";
 import { BadgeIndianRupee, Clock, ShieldCheck, UserCheck } from "lucide-react";
 
 const points = [
@@ -27,8 +28,8 @@ export function WhyChooseUs() {
   return (
     <section className="section">
       <div className="container">
-        <h2 className="text-center text-2xl md:text-3xl">Why Choose Urbania Hire Rajasthan</h2>
-        <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <SectionHeading eyebrow="Why Choose Us" title="Why Choose" highlight="Urbania Hire Jodhpur" />
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {points.map((point) => (
             <div key={point.title} className="relative overflow-hidden rounded-2xl p-[1.5px]">
               {/* Oversized conic-gradient rotating behind the card; only the p-[1.5px] sliver

@@ -17,7 +17,7 @@ export const services: Service[] = [
     shortDescription:
       "Force Urbania hire for baraat, guest transfers and wedding logistics across Rajasthan's destination wedding venues.",
     intro: [
-      "Rajasthan hosts some of India's largest destination weddings, and moving guests between hotels, venues and airports is often the most stressful part of the event. Urbania Hire Rajasthan supplies decorated, driver-led Force Urbania vehicles that keep wedding parties, baraatis and out-of-town guests moving on schedule.",
+      "Rajasthan hosts some of India's largest destination weddings, and moving guests between hotels, venues and airports is often the most stressful part of the event. Urbania Hire Jodhpur supplies decorated, driver-led Force Urbania vehicles that keep wedding parties, baraatis and out-of-town guests moving on schedule.",
       "We work with wedding planners in Udaipur, Jaipur and Jodhpur on multi-day itineraries covering airport pickup, hotel shuttles, sangeet and baraat transport, and return drops — coordinated from a single point of contact.",
     ],
     highlights: [

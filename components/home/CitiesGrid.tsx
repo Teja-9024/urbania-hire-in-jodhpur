@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SectionHeading } from "@/components/shared/SectionHeading";
 import { ArrowRight } from "lucide-react";
 import { cities } from "@/data/cities";
 import { CityCard } from "@/components/shared/CityCard";
@@ -12,14 +13,13 @@ export function CitiesGrid() {
   return (
     <section className="section bg-muted/40">
       <div className="container">
-        <div className="flex flex-col items-center gap-2 text-center">
-          <h2 className="text-2xl md:text-3xl">Urbania Hire Across Rajasthan</h2>
-          <p className="max-w-2xl text-muted-foreground">
-            We serve every major Rajasthan city and tourist circuit — pick a city to see local pricing,
-            popular routes and pickup details.
-          </p>
-        </div>
-        <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <SectionHeading
+          eyebrow="Cities We Serve"
+          title="Urbania Hire"
+          highlight="Across Rajasthan"
+          description="We serve every major Rajasthan city and tourist circuit — pick a city to see local pricing, popular routes and pickup details."
+        />
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {FEATURED_SLUGS.map((slug) => cities.find((c) => c.slug === slug))
             .filter((city): city is City => Boolean(city))
             .map((city) => (

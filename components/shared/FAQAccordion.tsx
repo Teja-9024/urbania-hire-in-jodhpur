@@ -1,4 +1,5 @@
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
+import { SectionHeading } from "@/components/shared/SectionHeading";
 import { FAQItem } from "@/types";
 import { FAQSchema } from "@/components/schema/FAQSchema";
 
@@ -8,12 +9,8 @@ export function FAQAccordion({ faqs, title = "Frequently Asked Questions" }: { f
   return (
     <section className="section" aria-labelledby="faq-heading">
       <div className="container-narrow">
-        {title && (
-          <h2 id="faq-heading" className="text-2xl md:text-3xl">
-            {title}
-          </h2>
-        )}
-        <Accordion type="single" collapsible className="mt-6">
+        {title && <SectionHeading id="faq-heading" eyebrow="FAQs" title={title} />}
+        <Accordion type="single" collapsible className="mt-8">
           {faqs.map((faq, index) => (
             <AccordionItem key={index} value={`faq-${index}`}>
               <AccordionTrigger>{faq.question}</AccordionTrigger>

@@ -31,7 +31,7 @@ export function websiteSchema() {
     "@id": `${siteConfig.url}/#website`,
     url: siteConfig.url,
     name: siteConfig.name,
-    alternateName: ["Urbania Hire", "Urbania Hire Rajasthan"],
+    alternateName: ["Urbania Hire", "Urbania Hire Jodhpur", "Force Urbania on Rent in Jodhpur"],
     description: siteConfig.description,
     inLanguage: "en-IN",
     publisher: { "@id": `${siteConfig.url}/#organization` },
@@ -75,10 +75,10 @@ export function localBusinessSchema() {
       latitude: siteConfig.geo.lat,
       longitude: siteConfig.geo.lng,
     },
-    areaServed: {
-      "@type": "State",
-      name: "Rajasthan",
-    },
+    areaServed: [
+      { "@type": "City", name: "Jodhpur" },
+      { "@type": "State", name: "Rajasthan" },
+    ],
   };
 }
 

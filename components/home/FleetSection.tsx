@@ -1,16 +1,17 @@
 import { vehicleGroups, vehicles } from "@/data/vehicles";
+import { SectionHeading } from "@/components/shared/SectionHeading";
 import { FleetCard } from "@/components/shared/FleetCard";
 
 export function FleetSection() {
   return (
     <section className="section">
       <div className="container">
-        <div className="flex flex-col items-center gap-2 text-center">
-          <h2 className="text-2xl md:text-3xl">Our Fleet</h2>
-          <p className="max-w-2xl text-muted-foreground">
-            Force Urbania vans, mini buses, coaches and cars — matched to your group size.
-          </p>
-        </div>
+        <SectionHeading
+          eyebrow="Direct Owner Fleet in Jodhpur"
+          title="Choose Your"
+          highlight="Force Urbania On Rent In Jodhpur"
+          description="Whether you need a luxury van for Jodhpur local sightseeing, wedding guest mobility, or an outstation holiday to Jaisalmer and Udaipur, we have the exact seating model ready at fixed transparent rates."
+        />
 
         {vehicleGroups.map((group) => {
           const items = vehicles.filter((v) => v.category === group.category);

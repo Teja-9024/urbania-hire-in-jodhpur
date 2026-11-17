@@ -1,18 +1,18 @@
 import Image from "next/image";
+import { SectionHeading } from "@/components/shared/SectionHeading";
 import { CoverageStops } from "@/components/home/CoverageStops";
 
 export function CoverageMapSection() {
   return (
     <section className="section">
       <div className="container">
-        <div className="flex flex-col items-center gap-2 text-center">
-          <h2 className="text-2xl md:text-3xl">Where We Operate in Rajasthan</h2>
-          <p className="max-w-2xl text-muted-foreground">
-            From Jaisalmer to Jaipur, Bikaner to Udaipur — our Urbania fleet covers every major city and
-            tourist circuit across the state.
-          </p>
-        </div>
-        <div className="mt-8 grid items-center gap-10 md:grid-cols-2">
+        <SectionHeading
+          eyebrow="Our Coverage"
+          title="Where We Operate"
+          highlight="in Rajasthan"
+          description="From Jaisalmer to Jaipur, Bikaner to Udaipur — our Urbania fleet covers every major city and tourist circuit across the state."
+        />
+        <div className="mt-10 grid items-center gap-10 md:grid-cols-2">
           <Image
             src="/images/maprajcity.png"
             alt="Map of Rajasthan showing Urbania Hire coverage across Jaisalmer, Bikaner, Jodhpur, Jaipur and Udaipur"

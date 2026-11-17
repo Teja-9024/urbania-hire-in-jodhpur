@@ -87,6 +87,10 @@ export interface Vehicle {
   gallery: string[];
   description: string;
   features: string[];
+  /** Optional rate shown on the card, in rupees per km. Hidden when not set. */
+  pricePerKm?: number;
+  /** Optional minimum billable km per day, shown beside the rate. */
+  minKmPerDay?: number;
 }
 
 export interface Testimonial {
