@@ -1,5 +1,5 @@
 /** Site's GA4 property. Measurement IDs are public (they ship in the page HTML), so it is safe to keep here. */
-const DEFAULT_GA_MEASUREMENT_ID = "G-4RYVX2JHDH";
+const DEFAULT_GA_MEASUREMENT_ID = "G-NFDNMQBNMF";
 
 /**
  * GA4 measurement ID. Set NEXT_PUBLIC_GA_MEASUREMENT_ID to override it, or to a non-empty
